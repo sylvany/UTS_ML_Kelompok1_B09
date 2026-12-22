@@ -46,3 +46,12 @@ https://www.kaggle.com/datasets/deeplumiere/hyperscale-data-center-dataset?selec
 4. Sel W dan AI menyimpan tabel hasil ke folder `hasil_milestone1/`.
 
 Seed yang dipakai 42. Waktu untuk seluruh notebook sekitar 10 sampai 20 menit.
+
+## Milestone 2
+
+- `UTS_Project_B09_Milestone2.ipynb` : notebook Milestone 1 ditambah model Autoencoder di bagian akhir
+- `hasil_milestone2/` : tabel, visualisasi, dan konfigurasi eksperimen
+- `Laporan_Milestone2_B09.pdf` : laporan Milestone 2 (rencana Pertemuan 10-14 pada Bab 9)
+
+Cara menjalankan sama seperti petunjuk di atas, memakai notebook Milestone 2. Hasil diunduh sebagai `hasil_milestone2.zip`. Keluaran sel Milestone 2 berasal dari Python 3.12, scikit-learn 1.6.1, dan pandas 2.2.3.
+
