@@ -1,0 +1,4 @@
+seed=42; fold_pilih=[1, 2, 3]; fold_konfirmasi=[4, 5]
+terpilih=ae bottleneck=12 alpha=0.01 | tanpa PCA
+arsitektur=21-16-bottleneck-16-21; relu; adam; batch=256; lr=0.001; max_iter=60; early_stopping
+python=3.12.3; sklearn=1.6.1

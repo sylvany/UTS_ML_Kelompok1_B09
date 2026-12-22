@@ -1,0 +1,8 @@
+,Jaccard dengan autoencoder
+Isolation Forest (baseline),0.060304837640821736
+One-Class SVM gamma=scale,0.0745466756212223
+"One-Class SVM gamma=0,02",0.06951871657754011
+K-Means K=2,0.07526881720430108
+"LOF 10 tetangga, PCA 90%",0.10420979986197378
+Isolation Forest 300 pohon,0.0738255033557047
+Autoencoder (tambahan),1.0
