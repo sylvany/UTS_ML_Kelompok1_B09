@@ -63,3 +63,11 @@ Cara menjalankan sama seperti petunjuk di atas, memakai notebook Milestone 2. Ha
 - `Laporan_Milestone3_B09.pdf` : laporan Milestone 3
 
 Jalankan notebook Milestone 3 di Google Colab dengan Run all. Seed 42, scikit-learn 1.6.1. Keputusan sementara: memakai 21 fitur dengan One-Class SVM sebagai kandidat utama.
+
+## Milestone 4
+
+- `Project_B09_Milestone4.ipynb` : notebook Milestone 3 ditambah eksperimen representasi domain di bagian akhir
+- `hasil_milestone4/` : tabel perbandingan, pola kesalahan, dan visualisasi
+- `Laporan_Milestone4_B09.pdf` : laporan Milestone 4
+
+Representasi: asli (21 fitur), per tipe server, residual (selisih sensor dengan nilai dugaan dari beban dan tipe server), dan gabungan. Metode: One-Class SVM, Isolation Forest, Mahalanobis. Rekomendasi P12: representasi gabungan dengan One-Class SVM, didampingi Isolation Forest 300 pohon. Jalankan dengan Run all di Google Colab.

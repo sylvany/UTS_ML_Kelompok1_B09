@@ -1,0 +1,133 @@
+Representasi,Metode,Kolom,Nilai,High,Terlewat,% terlewat
+asli,One-Class SVM,server_type,GPU,1801,1344,74.62520821765686
+asli,One-Class SVM,server_type,Compute,9062,8334,91.96645332156257
+asli,One-Class SVM,server_type,Edge,997,837,83.95185556670009
+asli,One-Class SVM,server_type,Storage,1154,916,79.37608318890814
+asli,One-Class SVM,cooling_type,Air,10474,9412,89.86060721787283
+asli,One-Class SVM,cooling_type,Liquid,1470,1111,75.578231292517
+asli,One-Class SVM,cooling_type,Hybrid,1070,908,84.85981308411215
+asli,One-Class SVM,datacenter_region,NA,2175,1862,85.60919540229885
+asli,One-Class SVM,datacenter_region,APAC,8620,7872,91.32250580046404
+asli,One-Class SVM,datacenter_region,EU,1645,1279,77.75075987841944
+asli,One-Class SVM,datacenter_region,ME,574,418,72.82229965156795
+asli,IF 300 pohon,server_type,GPU,1801,820,45.53026096612992
+asli,IF 300 pohon,server_type,Compute,9062,8483,93.61068196866033
+asli,IF 300 pohon,server_type,Edge,997,843,84.55366098294884
+asli,IF 300 pohon,server_type,Storage,1154,869,75.30329289428076
+asli,IF 300 pohon,cooling_type,Air,10474,9254,88.35210998663356
+asli,IF 300 pohon,cooling_type,Liquid,1470,967,65.78231292517007
+asli,IF 300 pohon,cooling_type,Hybrid,1070,794,74.20560747663552
+asli,IF 300 pohon,datacenter_region,NA,2175,1636,75.2183908045977
+asli,IF 300 pohon,datacenter_region,APAC,8620,7917,91.84454756380511
+asli,IF 300 pohon,datacenter_region,EU,1645,1143,69.48328267477204
+asli,IF 300 pohon,datacenter_region,ME,574,319,55.57491289198606
+asli,Mahalanobis,server_type,GPU,1801,1337,74.23653525818989
+asli,Mahalanobis,server_type,Compute,9062,8425,92.97064665636725
+asli,Mahalanobis,server_type,Edge,997,793,79.53861584754263
+asli,Mahalanobis,server_type,Storage,1154,930,80.58925476603119
+asli,Mahalanobis,cooling_type,Air,10474,9615,91.79873973649035
+asli,Mahalanobis,cooling_type,Liquid,1470,1032,70.20408163265306
+asli,Mahalanobis,cooling_type,Hybrid,1070,838,78.31775700934578
+asli,Mahalanobis,datacenter_region,NA,2175,1773,81.51724137931035
+asli,Mahalanobis,datacenter_region,APAC,8620,8089,93.83990719257541
+asli,Mahalanobis,datacenter_region,EU,1645,1163,70.69908814589667
+asli,Mahalanobis,datacenter_region,ME,574,460,80.13937282229965
+per tipe,One-Class SVM,server_type,GPU,1801,1273,70.68295391449195
+per tipe,One-Class SVM,server_type,Compute,9062,8489,93.6768925182079
+per tipe,One-Class SVM,server_type,Edge,997,767,76.9307923771314
+per tipe,One-Class SVM,server_type,Storage,1154,930,80.58925476603119
+per tipe,One-Class SVM,cooling_type,Air,10474,9461,90.32843230857361
+per tipe,One-Class SVM,cooling_type,Liquid,1470,1141,77.61904761904762
+per tipe,One-Class SVM,cooling_type,Hybrid,1070,857,80.09345794392523
+per tipe,One-Class SVM,datacenter_region,NA,2175,1771,81.42528735632185
+per tipe,One-Class SVM,datacenter_region,APAC,8620,8032,93.17865429234338
+per tipe,One-Class SVM,datacenter_region,EU,1645,1282,77.93313069908815
+per tipe,One-Class SVM,datacenter_region,ME,574,374,65.1567944250871
+per tipe,IF 300 pohon,server_type,GPU,1801,846,46.97390338700722
+per tipe,IF 300 pohon,server_type,Compute,9062,8591,94.80247186051645
+per tipe,IF 300 pohon,server_type,Edge,997,771,77.3319959879639
+per tipe,IF 300 pohon,server_type,Storage,1154,923,79.98266897746967
+per tipe,IF 300 pohon,cooling_type,Air,10474,9281,88.60989115906052
+per tipe,IF 300 pohon,cooling_type,Liquid,1470,1052,71.56462585034014
+per tipe,IF 300 pohon,cooling_type,Hybrid,1070,798,74.57943925233644
+per tipe,IF 300 pohon,datacenter_region,NA,2175,1624,74.66666666666667
+per tipe,IF 300 pohon,datacenter_region,APAC,8620,8000,92.80742459396751
+per tipe,IF 300 pohon,datacenter_region,EU,1645,1190,72.3404255319149
+per tipe,IF 300 pohon,datacenter_region,ME,574,317,55.22648083623694
+per tipe,Mahalanobis,server_type,GPU,1801,1180,65.51915602443087
+per tipe,Mahalanobis,server_type,Compute,9062,8410,92.80512028249834
+per tipe,Mahalanobis,server_type,Edge,997,769,77.13139418254764
+per tipe,Mahalanobis,server_type,Storage,1154,916,79.37608318890814
+per tipe,Mahalanobis,cooling_type,Air,10474,9495,90.65304563681497
+per tipe,Mahalanobis,cooling_type,Liquid,1470,922,62.72108843537415
+per tipe,Mahalanobis,cooling_type,Hybrid,1070,858,80.18691588785046
+per tipe,Mahalanobis,datacenter_region,NA,2175,1749,80.41379310344827
+per tipe,Mahalanobis,datacenter_region,APAC,8620,7965,92.4013921113689
+per tipe,Mahalanobis,datacenter_region,EU,1645,1207,73.37386018237082
+per tipe,Mahalanobis,datacenter_region,ME,574,354,61.672473867595826
+residual,One-Class SVM,server_type,GPU,1801,844,46.86285397001665
+residual,One-Class SVM,server_type,Compute,9062,8510,93.90862944162437
+residual,One-Class SVM,server_type,Edge,997,760,76.22868605817452
+residual,One-Class SVM,server_type,Storage,1154,940,81.45580589254766
+residual,One-Class SVM,cooling_type,Air,10474,9431,90.04200878365477
+residual,One-Class SVM,cooling_type,Liquid,1470,824,56.054421768707485
+residual,One-Class SVM,cooling_type,Hybrid,1070,799,74.67289719626167
+residual,One-Class SVM,datacenter_region,NA,2175,1469,67.54022988505747
+residual,One-Class SVM,datacenter_region,APAC,8620,8126,94.2691415313225
+residual,One-Class SVM,datacenter_region,EU,1645,1037,63.039513677811556
+residual,One-Class SVM,datacenter_region,ME,574,422,73.5191637630662
+residual,IF 300 pohon,server_type,GPU,1801,720,39.97779011660189
+residual,IF 300 pohon,server_type,Compute,9062,8627,95.19973515780181
+residual,IF 300 pohon,server_type,Edge,997,851,85.35606820461385
+residual,IF 300 pohon,server_type,Storage,1154,997,86.39514731369151
+residual,IF 300 pohon,cooling_type,Air,10474,9516,90.85354210425817
+residual,IF 300 pohon,cooling_type,Liquid,1470,916,62.31292517006802
+residual,IF 300 pohon,cooling_type,Hybrid,1070,763,71.30841121495327
+residual,IF 300 pohon,datacenter_region,NA,2175,1402,64.45977011494253
+residual,IF 300 pohon,datacenter_region,APAC,8620,8222,95.38283062645012
+residual,IF 300 pohon,datacenter_region,EU,1645,1118,67.96352583586625
+residual,IF 300 pohon,datacenter_region,ME,574,453,78.9198606271777
+residual,Mahalanobis,server_type,GPU,1801,1115,61.910049972237644
+residual,Mahalanobis,server_type,Compute,9062,8344,92.07680423747517
+residual,Mahalanobis,server_type,Edge,997,780,78.234704112337
+residual,Mahalanobis,server_type,Storage,1154,918,79.54939341421144
+residual,Mahalanobis,cooling_type,Air,10474,9563,91.30227229329769
+residual,Mahalanobis,cooling_type,Liquid,1470,809,55.034013605442176
+residual,Mahalanobis,cooling_type,Hybrid,1070,785,73.36448598130842
+residual,Mahalanobis,datacenter_region,NA,2175,1658,76.22988505747126
+residual,Mahalanobis,datacenter_region,APAC,8620,8019,93.02784222737819
+residual,Mahalanobis,datacenter_region,EU,1645,1082,65.77507598784194
+residual,Mahalanobis,datacenter_region,ME,574,398,69.33797909407666
+gabungan,One-Class SVM,server_type,GPU,1801,1162,64.51971127151582
+gabungan,One-Class SVM,server_type,Compute,9062,8438,93.11410284705363
+gabungan,One-Class SVM,server_type,Edge,997,817,81.94583751253761
+gabungan,One-Class SVM,server_type,Storage,1154,863,74.78336221837088
+gabungan,One-Class SVM,cooling_type,Air,10474,9463,90.34752721023487
+gabungan,One-Class SVM,cooling_type,Liquid,1470,955,64.96598639455783
+gabungan,One-Class SVM,cooling_type,Hybrid,1070,862,80.5607476635514
+gabungan,One-Class SVM,datacenter_region,NA,2175,1721,79.1264367816092
+gabungan,One-Class SVM,datacenter_region,APAC,8620,7994,92.73781902552204
+gabungan,One-Class SVM,datacenter_region,EU,1645,1173,71.30699088145896
+gabungan,One-Class SVM,datacenter_region,ME,574,392,68.29268292682927
+gabungan,IF 300 pohon,server_type,GPU,1801,521,28.92837312604109
+gabungan,IF 300 pohon,server_type,Compute,9062,8516,93.97483999117192
+gabungan,IF 300 pohon,server_type,Edge,997,829,83.1494483450351
+gabungan,IF 300 pohon,server_type,Storage,1154,911,78.94280762564992
+gabungan,IF 300 pohon,cooling_type,Air,10474,9197,87.80790528928776
+gabungan,IF 300 pohon,cooling_type,Liquid,1470,862,58.63945578231292
+gabungan,IF 300 pohon,cooling_type,Hybrid,1070,718,67.10280373831776
+gabungan,IF 300 pohon,datacenter_region,NA,2175,1419,65.24137931034483
+gabungan,IF 300 pohon,datacenter_region,APAC,8620,8009,92.91183294663573
+gabungan,IF 300 pohon,datacenter_region,EU,1645,1013,61.580547112462
+gabungan,IF 300 pohon,datacenter_region,ME,574,336,58.536585365853654
+gabungan,Mahalanobis,server_type,GPU,1801,1216,67.51804553026096
+gabungan,Mahalanobis,server_type,Compute,9062,8476,93.53343632752151
+gabungan,Mahalanobis,server_type,Edge,997,801,80.34102306920762
+gabungan,Mahalanobis,server_type,Storage,1154,952,82.49566724436743
+gabungan,Mahalanobis,cooling_type,Air,10474,9582,91.48367385907963
+gabungan,Mahalanobis,cooling_type,Liquid,1470,1022,69.52380952380952
+gabungan,Mahalanobis,cooling_type,Hybrid,1070,841,78.59813084112149
+gabungan,Mahalanobis,datacenter_region,NA,2175,1799,82.71264367816093
+gabungan,Mahalanobis,datacenter_region,APAC,8620,8034,93.20185614849188
+gabungan,Mahalanobis,datacenter_region,EU,1645,1232,74.8936170212766
+gabungan,Mahalanobis,datacenter_region,ME,574,380,66.2020905923345

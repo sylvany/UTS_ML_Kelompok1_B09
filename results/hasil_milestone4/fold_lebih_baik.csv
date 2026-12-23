@@ -1,0 +1,13 @@
+Representasi,Metode,ROC-AUC proxy,PR-AUC proxy,PR-AUC sintetis,F1@0.05
+asli,One-Class SVM,0,0,0,0
+asli,IF 300 pohon,0,5,0,5
+asli,Mahalanobis,0,0,5,0
+per tipe,One-Class SVM,0,0,5,2
+per tipe,IF 300 pohon,0,0,0,5
+per tipe,Mahalanobis,0,0,5,5
+residual,One-Class SVM,0,1,0,5
+residual,IF 300 pohon,0,0,0,5
+residual,Mahalanobis,0,0,5,5
+gabungan,One-Class SVM,2,3,5,5
+gabungan,IF 300 pohon,0,5,0,5
+gabungan,Mahalanobis,0,0,5,2
