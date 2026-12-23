@@ -1,0 +1,25 @@
+Model,Kondisi,ROC-AUC proxy,PR-AUC proxy,PR-AUC sintetis,F1@0.05
+IF baseline,A: 18 asli,0,0,0,0
+IF baseline,Acuan M2: 21,0,0,2,3
+IF baseline,B1: 24 numerik,0,0,0,1
+IF baseline,B2: 24 + kategorikal,0,0,0,0
+IF baseline,C: seleksi dari A,1,2,1,1
+IF baseline,D: seleksi dari B2,0,0,0,0
+IF 300 pohon,A: 18 asli,0,0,0,0
+IF 300 pohon,Acuan M2: 21,0,5,0,5
+IF 300 pohon,B1: 24 numerik,3,3,2,3
+IF 300 pohon,B2: 24 + kategorikal,0,0,0,0
+IF 300 pohon,C: seleksi dari A,2,2,0,4
+IF 300 pohon,D: seleksi dari B2,0,0,0,0
+One-Class SVM,A: 18 asli,0,0,0,0
+One-Class SVM,Acuan M2: 21,5,5,4,3
+One-Class SVM,B1: 24 numerik,0,0,5,0
+One-Class SVM,B2: 24 + kategorikal,0,0,5,0
+One-Class SVM,C: seleksi dari A,0,0,0,0
+One-Class SVM,D: seleksi dari B2,0,0,0,0
+Autoencoder,A: 18 asli,0,0,0,0
+Autoencoder,Acuan M2: 21,1,2,3,3
+Autoencoder,B1: 24 numerik,3,1,1,2
+Autoencoder,B2: 24 + kategorikal,2,2,1,4
+Autoencoder,C: seleksi dari A,3,3,0,2
+Autoencoder,D: seleksi dari B2,0,4,0,4

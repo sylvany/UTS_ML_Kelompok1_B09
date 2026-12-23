@@ -1,0 +1,5 @@
+,,0
+fan_speed_rpm,airflow_cfm,0.9738
+cpu_utilization,workload_intensity,0.9693
+power_supply_efficiency,ups_battery_health,0.9245
+inlet_temperature_c,power_supply_efficiency,-0.8547

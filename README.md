@@ -55,3 +55,11 @@ Seed yang dipakai 42. Waktu untuk seluruh notebook sekitar 10 sampai 20 menit.
 
 Cara menjalankan sama seperti petunjuk di atas, memakai notebook Milestone 2. Hasil diunduh sebagai `hasil_milestone2.zip`. Keluaran sel Milestone 2 berasal dari Python 3.12, scikit-learn 1.6.1, dan pandas 2.2.3.
 
+
+## Milestone 3
+
+- `Project_B09_Milestone3.ipynb` : notebook Milestone 2 ditambah analisis fitur, feature engineering, dan seleksi fitur di bagian akhir
+- `hasil_milestone3/` : analisis fitur, konfigurasi hasil per fold, tabel perbandingan, dan visualisasi
+- `Laporan_Milestone3_B09.pdf` : laporan Milestone 3
+
+Jalankan notebook Milestone 3 di Google Colab dengan Run all. Seed 42, scikit-learn 1.6.1. Keputusan sementara: memakai 21 fitur dengan One-Class SVM sebagai kandidat utama.
