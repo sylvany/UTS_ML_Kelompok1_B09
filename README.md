@@ -24,7 +24,6 @@ Outlier Factor, One-Class SVM, dan K-Means. Kolom `failure_risk_level = High`
 hanya dipakai sebagai label pembanding saat evaluasi, bukan sebagai fitur.
 
 **Laporan akhir:** [reports/final_report/Final_Project_Report.pdf](reports/final_report/Final_Project_Report.pdf)
-**Slide:** [reports/final_report/Final_Project_Presentation.pptx](reports/final_report/Final_Project_Presentation.pptx)
 
 ## Isi repository
 
