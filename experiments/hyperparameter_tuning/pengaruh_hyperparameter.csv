@@ -1,0 +1,9 @@
+model,hyperparameter,pengaruh
+One-Class SVM,nu,0.3628
+One-Class SVM,gamma,0.3335
+One-Class SVM,representasi,0.2123
+One-Class SVM,n_sub,0.0914
+Isolation Forest,representasi,0.778
+Isolation Forest,max_samples,0.1523
+Isolation Forest,max_features,0.0486
+Isolation Forest,n_estimators,0.0211

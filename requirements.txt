@@ -1,0 +1,11 @@
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+optuna==5.1.0
+joblib
+jupyter
+nbclient
+nbformat
+ipykernel

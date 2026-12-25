@@ -1,0 +1,16 @@
+contoh,tipe,persentil,fitur,nilai,median_latih,penurunan_skor
+TP (skor tertinggi),GPU,0.9998,exhaust_temperature_c,57.988,28.4585,8.967831526157287
+TP (skor tertinggi),GPU,0.9998,workload_intensity,0.132,0.552,6.9371179093254725
+TP (skor tertinggi),GPU,0.9998,power_consumption_kw,222.859,103.9575,5.649289707555527
+TP (skor tertinggi),GPU,0.9998,network_throughput_gbps,22.986,14.128,0.35412919369454166
+TP (skor tertinggi),GPU,0.9998,network_latency_ms,99.593,59.2645,0.2326668786515187
+FP (skor tertinggi),GPU,1.0,power_consumption_kw,390.9,103.9575,13.448545312402482
+FP (skor tertinggi),GPU,1.0,workload_intensity,0.119,0.552,9.345478775042775
+FP (skor tertinggi),GPU,1.0,network_latency_ms,34.234,59.2645,0.19981431264424643
+FP (skor tertinggi),GPU,1.0,ambient_temperature_c,7.491,17.612499999999997,0.17528090664472096
+FP (skor tertinggi),GPU,1.0,power_supply_efficiency,0.97,0.93,0.0910769126539357
+FN (skor terendah),Compute,0.0136,cooling_efficiency,0.865,0.96,0.4583269902431759
+FN (skor terendah),Compute,0.0136,fan_speed_rpm,3204.962,2747.996,0.2897368917595742
+FN (skor terendah),Compute,0.0136,cpu_utilization,54.07,47.203,0.159512115092447
+FN (skor terendah),Compute,0.0136,airflow_cfm,185.612,164.388,0.15500623431178795
+FN (skor terendah),Compute,0.0136,memory_utilization,53.202,56.609,0.10536783390546844

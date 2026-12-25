@@ -1,0 +1,6 @@
+Python  : 3.13.18
+OS      : Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39
+numpy   : 2.2.6
+pandas  : 2.2.3
+scipy   : 1.15.3
+sklearn : 1.6.1

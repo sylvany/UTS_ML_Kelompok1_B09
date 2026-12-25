@@ -1,0 +1,4 @@
+Model,Metode tuning,Hyperparameter yang diuji,Jumlah trial
+One-Class SVM,Optuna (TPE),"representasi, gamma, nu, n_sub",30
+Isolation Forest,Optuna (TPE),"representasi, n_estimators, max_samples, max_features",30
+Mahalanobis,Grid Search,"representasi, kovarians",18

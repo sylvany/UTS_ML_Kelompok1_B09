@@ -1,0 +1,6 @@
+,server_type,cooling_type,datacenter_region,failure_risk_level,gpu_utilization,exhaust_temperature_c,power_supply_efficiency,ups_battery_health,power_consumption_kw,persentil skor B,fitur paling ekstrem (|z|),|z| maks
+93616,GPU,Liquid,EU,Low,82.637,39.612,0.95,84.494,795.705,1.0,power_consumption_kw,7.29
+1433,GPU,Air,ME,Medium,85.789,44.958,0.92,76.097,909.51,1.0,power_consumption_kw,8.551
+71268,GPU,Air,EU,Medium,55.306,35.764,0.92,79.308,715.294,1.0,power_consumption_kw,6.399
+63111,GPU,Air,EU,Low,60.914,36.209,0.96,92.802,770.804,1.0,power_consumption_kw,7.014
+78388,GPU,Liquid,EU,Low,74.775,38.987,0.95,93.684,798.953,1.0,power_consumption_kw,7.326

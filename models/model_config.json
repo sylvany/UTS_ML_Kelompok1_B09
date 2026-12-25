@@ -1,0 +1,35 @@
+{
+  "model_final": "Tuned: One-Class SVM",
+  "keluarga": "One-Class SVM",
+  "params": {
+    "representasi": "asli",
+    "gamma": 0.04356818645515027,
+    "nu": 0.030660869493753032,
+    "n_sub": 8000
+  },
+  "ambang_5persen": -0.5039177559616315,
+  "seed": 42,
+  "n_trial": 30,
+  "batas_jaccard": 0.7,
+  "semua_konfigurasi_terbaik": {
+    "One-Class SVM": {
+      "representasi": "asli",
+      "gamma": 0.04356818645515027,
+      "nu": 0.030660869493753032,
+      "n_sub": 8000
+    },
+    "Isolation Forest": {
+      "representasi": "asli",
+      "n_estimators": 250,
+      "max_samples": 4096,
+      "max_features": 0.5551204094986356
+    },
+    "Mahalanobis": {
+      "representasi": "asli",
+      "kovarians": "shrunk_0.1"
+    }
+  },
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "optuna": "5.1.0"
+}

@@ -1,0 +1,7 @@
+Nama,METRIK UTAMA (skor),STABILITAS,KOMPLEKSITAS,KEPUTUSAN
+Baseline: Isolation Forest,0.1414,SD 0.0178; J noise 0.84; J seed 0.60,2,Tidak lolos syarat
+Lama: One-Class SVM (A),0.431,SD 0.0103; J noise 0.87; J seed 0.89,3,Tidak dipilih
+Lama: IF 300 gabungan (C),0.2548,SD 0.0073; J noise 0.78; J seed 0.83,5,Tidak dipilih
+Tuned: One-Class SVM,0.4586,SD 0.0126; J noise 0.86; J seed 0.77,3,Model final
+Tuned: Isolation Forest,0.279,SD 0.0050; J noise 0.86; J seed 0.76,2,Tidak dipilih
+Tuned: Mahalanobis,0.3546,SD 0.0065; J noise 0.91; J seed 1.00,1,Tidak dipilih

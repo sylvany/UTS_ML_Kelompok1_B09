@@ -1,0 +1,7 @@
+baris,jenis,server_type,cooling_type,datacenter_region,failure_risk_level,temp_delta,gpu_utilization,power_consumption_kw,persentil
+88753,FN,Compute,Air,APAC,High,7.207000000000001,0.0,119.892,0.0136
+96663,FN,Compute,Hybrid,EU,High,7.561,0.0,106.254,0.01645
+80989,FN,Compute,Air,APAC,High,5.983999999999998,0.0,110.881,0.01945
+31758,FP,GPU,Liquid,EU,Low,3.644000000000002,13.325,390.9,1.0
+72162,FP,GPU,Liquid,EU,Low,3.801000000000002,11.992,374.804,0.99995
+98827,FP,Compute,Air,NA,Medium,5.2719999999999985,0.0,106.05,0.9999

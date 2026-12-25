@@ -1,0 +1,4 @@
+Model,Best Parameters,Best CV Score,STD,Lolos syarat
+One-Class SVM,"representasi=asli, gamma=0.04357, nu=0.03066, n_sub=8000",0.4586,0.0126,ya
+Isolation Forest,"representasi=asli, n_estimators=250, max_samples=4096, max_features=0.5551",0.279,0.005,ya
+Mahalanobis,"representasi=asli, kovarians=shrunk_0.1",0.3546,0.0065,ya

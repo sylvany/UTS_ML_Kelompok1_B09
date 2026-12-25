@@ -1,0 +1,6 @@
+PERTIMBANGAN,HASIL DAN ALASAN
+PERFORMA,Skor 0.4586 (baseline 0.1414); ROC-AUC proxy 0.6811; PR-AUC sintetis 0.5762; lebih baik dari baseline di 5/5 fold
+STABILITAS,SD skor 0.0126; Jaccard noise 0.86; Jaccard seed 0.77
+KOMPLEKSITAS,"Tingkat 3; representasi=asli, gamma=0.04357, nu=0.03066, n_sub=8000"
+EFISIENSI,Fit 0.18 dtk; prediksi 0.157 dtk per fold
+KESESUAIAN DENGAN TUJUAN PROYEK,Unsupervised: fit tidak memakai label; label proxy hanya untuk menilai dan memilih konfigurasi

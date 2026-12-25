@@ -1,0 +1,7 @@
+{
+  "selisih_skor_maks": 0.0,
+  "ambang_latih": -0.5039177559616315,
+  "persen_ditandai_uji_dengan_ambang_latih": 4.8,
+  "precision": 0.3770833333333333,
+  "recall": 0.11124769514443761
+}

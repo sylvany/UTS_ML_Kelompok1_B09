@@ -1,0 +1,6 @@
+,server_type,cooling_type,datacenter_region,failure_risk_level,gpu_utilization,exhaust_temperature_c,power_supply_efficiency,ups_battery_health,power_consumption_kw,persentil skor B,fitur paling ekstrem (|z|),|z| maks
+63718,Compute,Air,APAC,High,0.0,30.582,0.89,59.718,122.649,0.009,ups_battery_health,1.5
+43252,Compute,Air,NA,High,0.0,29.717,0.89,63.625,117.287,0.011,cooling_efficiency,1.45
+2996,Compute,Air,APAC,High,0.0,30.354,0.89,67.447,122.504,0.015,cooling_efficiency,1.45
+32995,Compute,Air,APAC,High,0.0,29.911,0.89,66.124,118.768,0.015,cooling_efficiency,1.45
+88644,Compute,Hybrid,EU,High,0.0,29.259,0.89,64.967,99.405,0.016,power_supply_efficiency,1.256

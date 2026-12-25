@@ -1,0 +1,4 @@
+Bobot proxy,Skor tertinggi,Nilai
+0.25,Tuned: One-Class SVM,0.5068368848858062
+0.5,Tuned: One-Class SVM,0.4586241967779235
+0.75,Lama: One-Class SVM (A),0.41838814121428153

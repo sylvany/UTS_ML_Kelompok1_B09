@@ -1,12 +1,13 @@
 # Project B09: Deteksi Anomali Kondisi dan Kinerja Server
 
-Ujian Tengah Semester Pembelajaran Mesin, Program Studi Teknik Informatika,
+Proyek mata kuliah Pembelajaran Mesin, Program Studi Teknik Informatika,
 Universitas Mikroskil.
 
 ## Identitas
 
 - Project ID: B09
-- Nama kelompok: Kelompok 1
+- Judul: Deteksi Anomali Kondisi dan Kinerja Server pada Data Center
+- Nama kelompok: Kelompok 1 (IF-B Pagi)
 - Anggota:
   - Nailah Assyifa (231112334)
   - Miranda Nadilla Putri (231112195)
@@ -22,52 +23,57 @@ tanpa label anomali, memakai metode unsupervised: Isolation Forest, Local
 Outlier Factor, One-Class SVM, dan K-Means. Kolom `failure_risk_level = High`
 hanya dipakai sebagai label pembanding saat evaluasi, bukan sebagai fitur.
 
+**Laporan akhir:** [reports/final_report/Final_Project_Report.pdf](reports/final_report/Final_Project_Report.pdf)
+**Slide:** [reports/final_report/Final_Project_Presentation.pptx](reports/final_report/Final_Project_Presentation.pptx)
+
 ## Isi repository
 
-- `UTS_Project_B09_Milestone1.ipynb` : notebook utama (EDA, preprocessing,
-  baseline, model kandidat, validasi, ensemble, PCA dan clustering)
-- `hasil_milestone1/` : tabel hasil dan catatan eksperimen
-- `Laporan_UTS_ML_Kel1_B09_Final.pdf` : laporan UTS
+- `docs/` : overview, rumusan masalah, deskripsi dataset, referensi
+- `data/` : petunjuk mengunduh dataset
+- `notebooks/` : 01 sampai 09, dijalankan berurutan (output tersimpan)
+- `src/` : preprocessing, feature engineering, seleksi fitur, model, tuning, evaluasi, grafik
+- `experiments/` : hasil baseline, kandidat model, eksperimen fitur, tuning, dan perbandingan model
+- `results/` : grafik, evaluasi data uji, dan analisis error
+- `models/` : model final dan konfigurasinya
+- `reports/` : laporan PDF Milestone 1-7 dan laporan akhir
+- `reproducibility/` : environment, seed, konfigurasi, cara menjalankan
+
+## Tahapan
+
+| Milestone | Isi | Notebook | Hasil |
+|---|---|---|---|
+| M1 (minggu 1-7) | EDA, preprocessing, baseline, kandidat, ensemble, PCA/clustering | 01-06 | `experiments/baseline/`, `experiments/candidate_models/m1/` |
+| M2 | Autoencoder | 06 | `experiments/candidate_models/m2/` |
+| M3 | Feature engineering dan seleksi | 06 | `experiments/feature_experiments/m3/` |
+| M4 | Representasi domain (residual) | 06 | `experiments/feature_experiments/m4/` |
+| M5 | Evaluasi diagnostik | 06 | `results/error_analysis/m5/` |
+| M6 | Hyperparameter tuning dan pemilihan model | 07-08 | `experiments/hyperparameter_tuning/`, `experiments/model_comparison/` |
+| M7 | Evaluasi akhir, interpretasi, robustness, reproducibility | 09 | `results/evaluation/`, `results/error_analysis/` |
+
+## Model final
+
+One-Class SVM kernel RBF (gamma 0,04357; nu 0,03066; subsampel 8.000) pada 21 fitur, dipilih pada data latih dengan Stratified 5-Fold (Milestone 6).
+
+| Model (data uji, 20.000 baris) | ROC-AUC | PR-AUC | Precision@5% | Recall@5% | F1@5% | PR-AUC sintetis |
+|---|---|---|---|---|---|---|
+| Final (OCSVM tuned) | 0.6791 | 0.2787 | 0.3750 | 0.1152 | 0.1763 | 0.5742 |
+| OCSVM sebelum tuning | 0.7014 | 0.2947 | 0.3850 | 0.1183 | 0.1810 | 0.4783 |
+| OCSVM representasi gabungan (M4) | 0.7059 | 0.3083 | 0.4660 | 0.1432 | 0.2191 | 0.5384 |
+| Baseline Isolation Forest (M1) | 0.6111 | 0.2795 | 0.4450 | 0.1368 | 0.2092 | 0.1363 |
+
+Model final unggul pada anomali sintetis, tetapi lebih rendah dari konfigurasi sebelumnya pada label proxy High.
 
 ## Dataset
 
 Hyperscale Data Center Dataset (`green_ai_datacenter.csv`), data sintetis
-dengan 100.000 baris dan 35 kolom. Berkas tidak disertakan karena ukurannya
-besar. Unduh di:
-https://www.kaggle.com/datasets/deeplumiere/hyperscale-data-center-dataset?select=green_ai_datacenter.csv
+dengan 100.000 baris dan 35 kolom. Unduh di:
+https://www.kaggle.com/datasets/deeplumiere/hyperscale-data-center-dataset
 
 ## Petunjuk penggunaan
 
-1. Unduh `green_ai_datacenter.csv` dari tautan di atas.
-2. Buka notebook di Google Colab (Python 3, CPU cukup).
-3. Jalankan semua sel dari atas secara berurutan dan unggah CSV saat sel B
-   memintanya. Jangan menjalankan sel secara lepas karena sel-sel bergantung
-   pada variabel sebelumnya.
-4. Sel W dan AI menyimpan tabel hasil ke folder `hasil_milestone1/`.
+```bash
+pip install -r requirements.txt
+jupyter nbconvert --to notebook --execute --inplace notebooks/0*.ipynb
+```
 
-Seed yang dipakai 42. Waktu untuk seluruh notebook sekitar 10 sampai 20 menit.
-
-## Milestone 2
-
-- `UTS_Project_B09_Milestone2.ipynb` : notebook Milestone 1 ditambah model Autoencoder di bagian akhir
-- `hasil_milestone2/` : tabel, visualisasi, dan konfigurasi eksperimen
-- `Laporan_Milestone2_B09.pdf` : laporan Milestone 2 (rencana Pertemuan 10-14 pada Bab 9)
-
-Cara menjalankan sama seperti petunjuk di atas, memakai notebook Milestone 2. Hasil diunduh sebagai `hasil_milestone2.zip`. Keluaran sel Milestone 2 berasal dari Python 3.12, scikit-learn 1.6.1, dan pandas 2.2.3.
-
-
-## Milestone 3
-
-- `Project_B09_Milestone3.ipynb` : notebook Milestone 2 ditambah analisis fitur, feature engineering, dan seleksi fitur di bagian akhir
-- `hasil_milestone3/` : analisis fitur, konfigurasi hasil per fold, tabel perbandingan, dan visualisasi
-- `Laporan_Milestone3_B09.pdf` : laporan Milestone 3
-
-Jalankan notebook Milestone 3 di Google Colab dengan Run all. Seed 42, scikit-learn 1.6.1. Keputusan sementara: memakai 21 fitur dengan One-Class SVM sebagai kandidat utama.
-
-## Milestone 4
-
-- `Project_B09_Milestone4.ipynb` : notebook Milestone 3 ditambah eksperimen representasi domain di bagian akhir
-- `hasil_milestone4/` : tabel perbandingan, pola kesalahan, dan visualisasi
-- `Laporan_Milestone4_B09.pdf` : laporan Milestone 4
-
-Representasi: asli (21 fitur), per tipe server, residual (selisih sensor dengan nilai dugaan dari beban dan tipe server), dan gabungan. Metode: One-Class SVM, Isolation Forest, Mahalanobis. Rekomendasi P12: representasi gabungan dengan One-Class SVM, didampingi Isolation Forest 300 pohon. Jalankan dengan Run all di Google Colab.
+Detail: [reproducibility/run_instructions.md](reproducibility/run_instructions.md). Seed yang dipakai 42.
